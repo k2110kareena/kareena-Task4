@@ -1,0 +1,35 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    width:100vw;
+    height:100vh;
+    background-color:white;
+}
+
+.container{
+    width: 50vw;
+    margin-left: 25vw;
+    margin-right: 25vw;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    text-align: center;
+}
+
+image-box img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    color: white;
+    font-size: 20px;
+    background: linear-gradient(to right,orange,green);
+    cursor:pointer;
+}
